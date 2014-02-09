@@ -6,3 +6,4 @@
 | Arch Linux 64 2013-08 KVM/QEMU| https://vagrant-kvm-boxes.s3.amazonaws.com/archlinux-kvm.box | 657.6MB |
 | CentOS-6.4 amd64 KVM/QEMU | https://vagrant-kvm-boxes.s3.amazonaws.com/centos64-amd64-kvm.box | 461.4MB |
 | Fedora18 amd64 KVM/QEMU | https://vagrant-kvm-boxes.s3.amazonaws.com/fedora18-amd64-kvm.box | 800MB |
+| Fedora19 amd64 KVM/QEMU | https://vagrant-kvm-boxes.s3.amazonaws.com/fedora19-amd64-kvm.box | 478.1MB |
