@@ -16,10 +16,13 @@ There are several limitation for it.
 1. After you are find to use your custom box, you can use `vagrant package` to save it.
 
 
+# Installation Note
+
+* How to [[Install_on_Ubuntu]]
+
+* How to [[Install_on_Fedora]]
+
 # Development
 
 [Development note](wiki/Development-note)
-
-
-# Install
 
