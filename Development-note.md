@@ -58,5 +58,26 @@ When it reaches production status, it become 1.0.0.
 
 Before 0.9.x, APIs, configuration parameters and other behaviors will be changed without caution or migration pass.
 
+## Related projects
+
+Vagrant-KVM is a provider for KVM on Linux platform.
+There are a similar project and related projects with vagrant-kvm.
+
+1. vagrant-libvirt
+
+vagrant-libvirt is a provider for libvirt and kvm, xen and other visualization platforms.
+some developers are contributed to both project and  exchange ideas and codes each other. 
+
+1.  vagrant-mutate
+
+Vagrant-mutate is a command plugin to convert box images for another provider.
+Vagrant-kvm has a feature to convert in 0.1.4 and before, but now, 0.1.5 and after, deprecated and users are recommended to use vagrant-mutate.
+
+1. sahara
+
+sahara is a command plugin to make snapshot.
+It was proposed to support vagrant-kvm with sahara, and waiting confirmation of other developers, you.
+
+
 
 ## Contribution Guidelines
