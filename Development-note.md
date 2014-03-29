@@ -76,22 +76,19 @@ The release number of new features on `master` is changed to v0.1.7 not v0.1.6.
 Vagrant-KVM is a provider for KVM on Linux platform.
 There are a similar project and related projects with vagrant-kvm.
 
-1. vagrant-libvirt
-
+1. vagrant-libvirt: 
 [vagrant-libvirt](https://github.com/pradels/vagrant-libvirt) is a provider for libvirt and kvm, xen and other visualization platforms.
 some developers are contributed to both project and  exchange ideas and codes each other. 
 
-2.  vagrant-mutate
+2.  vagrant-mutate: 
 [Vagrant-mutate](https://github.com/sciurus/vagrant-mutate) is a command plugin to convert box images for another provider.
 Vagrant-kvm has a feature to convert in 0.1.4 and before, but now, 0.1.5 and after, deprecated and users are recommended to use vagrant-mutate.
 
-3. sahara
-
+3. sahara:
 [Sahara](https://github.com/jedi4ever/sahara) is a command plugin to make snapshot.
 It was proposed to support vagrant-kvm with sahara, and waiting confirmation of other developers, you.
 
-4. libvirt
-
+4. libvirt:
 [libvirt](http://www.libvirt.org/), [ruby-libvrt](http://www.libvirt.org/ruby/) are library depend on.
 
 
