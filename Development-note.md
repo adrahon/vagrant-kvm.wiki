@@ -58,6 +58,15 @@ When it reaches production status, it become 1.0.0.
 
 Before 0.9.x, APIs, configuration parameters and other behaviors will be changed without caution or migration pass.
 
+## Branches
+
+We basically use `master` branch for development in 0.x series.
+It is an exception when we need to release interim release to previous version that includes only single or some fixes. When necessary we make `-maint` branch such as `v0.1.5-maint`.
+It becomes next release and planed version is incremented.
+
+For example, we have released v0.1.5 in March, 2014. We are start development for v0.1.6 to add more feature and merged several changes. We found v0.1.5 is not working with Vagrant 1.5 that is released in March, 2014. It is not welcome to wait to v0.1.6 release for Vagrant 1.5 support, we decided to release interim fix release as v0.1.6 and the release number of new features is changed to v0.1.7 from v0.1.6.
+
+
 ## Related projects
 
 Vagrant-KVM is a provider for KVM on Linux platform.
