@@ -94,3 +94,35 @@ It was proposed to support vagrant-kvm with sahara, and waiting confirmation of 
 
 
 ## Contribution Guidelines
+
+### How To Contribute
+
+* Clone: git clone git://github.com/adrahon/vagrant-kvm.git
+
+* Get Setup
+
+* Create a topic branch: git checkout -b awesome_feature
+
+* Hack and Commit away.
+
+* Keep up to date: git fetch && git rebase origin/master
+
+* Test with Rspec
+
+Once you’re ready:
+
+* Fork the project on GitHub
+
+* Add your repository as a remote: git remote add your_remote your_repo
+
+* (Optional) setup Travis-CI for your repository
+
+* Push up your branch: git push your_remote awesome_feature
+
+* (Optional) check your Travis score whether passed
+
+* Create a Pull Request for the topic branch, asking for review.
+
+* Check your PR is passed on Travis
+
+* If not, fix your commit and push to your repository: git push your_remote awesome_feature
