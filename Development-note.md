@@ -1,8 +1,11 @@
 ## Development Environment
 
 There are several reference environment for development base.
+
 1. Ubuntu Precise(12.04) 64bit + [vagrant ppa](http://launchpad.net/~miurahr/+archive/vagrant)
+
 1. Ubuntu Trusty 64bit
+
 1. Fedora 12
 
 We provides Vagrant boxes for development and test
@@ -44,9 +47,11 @@ We set milestones for future releases. Vagrant-KVM is under active development a
 ### Versions
 
 We use (major).(minor).(patchlevel) versioning.
-In development status, major version is 0
+In development status, major version is 0.
 When Implementing major features, we increment minor version such as 0.2.0.
+
 When it reaches beta status, it may be 0.9.x.
+
 When it reaches production status, it become 1.0.0.
 
 Before 0.9.x, APIs, configuration parameters and other behaviors will be changed without caution or migration pass.
