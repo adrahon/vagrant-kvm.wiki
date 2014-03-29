@@ -64,7 +64,11 @@ We basically use `master` branch for development in 0.x series.
 It is an exception when we need to release interim release to previous version that includes only single or some fixes. When necessary we make `-maint` branch such as `v0.1.5-maint`.
 It becomes next release and planed version is incremented.
 
-For example, we have released v0.1.5 in March, 2014. We are start development for v0.1.6 to add more feature and merged several changes. We found v0.1.5 is not working with Vagrant 1.5 that is released in March, 2014. It is not welcome to wait to v0.1.6 release for Vagrant 1.5 support, we decided to release interim fix release as v0.1.6 and the release number of new features is changed to v0.1.7 from v0.1.6.
+Here is an example.
+
+We have released v0.1.5 in March, 2014. We started development for v0.1.6 to add more feature and merged several changes just after releasing v0.1.5. We found v0.1.5 is not working with Vagrant 1.5 that is released in March, 2014. Because it is not welcome to wait to a normal v0.1.6 release for Vagrant 1.5 support, we decided to release interim fix release as v0.1.6. 
+We start release branch 'v0.1.5-maint' for v0.1.6 release.
+The release number of new features on `master` is changed to v0.1.7 not v0.1.6.
 
 
 ## Related projects
