@@ -6,7 +6,9 @@ There are several reference environment for development base.
 
 1. Ubuntu Trusty 64bit
 
-1. Fedora 12
+1. Fedora 19
+
+1. Fedora 20
 
 We provides Vagrant boxes for development and test
 You can use it through Vagrantfile provided in `spec` directory.
