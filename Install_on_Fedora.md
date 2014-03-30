@@ -184,6 +184,17 @@ want it, please wait for a week or so for the 0.1.6 release.
 vagrant plugin install vagrant-kvm
 ```
 
+
+### (Optional) Set vagrant-kvm as the Default Vagrant Provider
+
+If you want to make vagrant-kvm as the default Vagrant provider, add
+the following line to your shell's init script (e.g. `.bashrc`).
+
+```bash
+export VAGRANT_DEFAULT_PROVIDER=kvm
+```
+
+
 ### (Optional) Build and Install a Development Version
 
 You can test a development version of vagrant-kvm.
