@@ -33,7 +33,7 @@
 Install the packages required to run vagrant-kvm.
 
 ```bash
-sudo yum -y install qemu-kvm libvirt libvirt-daemon-kvm redir
+sudo yum -y install qemu-kvm libvirt libvirt-daemon-kvm redir policycoreutils-python
 ```
 
 Just for sure, reboot your system after installation.
@@ -109,8 +109,8 @@ Logout and login again so that PolicyKit will recognize your group.
 
 ### Configure NFS Server
 
-Up to vagrant-kvm 0.1.5, NFS is the only way to share folders between
-Vagrant host and a guest VM. (vagrant-kvm 0.1.6 or newer will be shipped
+Up to vagrant-kvm 0.1.6, NFS is the only way to share folders between
+Vagrant host and a guest VM. (vagrant-kvm 0.1.7 or newer will be shipped
 with 9p share (virtfs) support as the default sharing protocol.)
 
 
@@ -149,6 +149,12 @@ sudo firewall-cmd --permanent --zone public --add-service nfs
 sudo firewall-cmd --reload
 ```
 
+### Prepare for 9p share
+
+Vagrant-kvm 0.1.7 or newer will be shipped with 9p share (virtfs) support as the default sharing protocol.
+There is a libvirt bug(not implemented yet) that is not allow file share with 9p by SELinux enforcement.
+To avoid it, you need to install policycoreutils-python package.
+Vagrant-kvm 0.1.7 or newer will fix it for you automatically.
 
 ## Install Vagrant
 
