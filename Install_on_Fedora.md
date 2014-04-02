@@ -209,6 +209,7 @@ You can test a development version of vagrant-kvm.
 
 ```bash
 sudo yum -y install gcc-c++ make libtool git libxml2-devel libxslt-devel
+sudo yum -y install ruby-devel rubygems rubygem-rake
 ```
 
 #### Build and Install vagrant-kvm
