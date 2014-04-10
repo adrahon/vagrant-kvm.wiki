@@ -65,3 +65,16 @@ cd vagrant-kvm
 gem build vagrant-kvm.gemspec
 vagrant plugin install vagrant-kvm-0.1.4.gem
 ```
+
+## Troubleshooting
+
+### vagrant up fails with a permission error
+
+Some versions of Ubuntu kernel has a bug that will cause vagrant-kvm to fail with a permission error on `vagrant up`. It is a kernel bug with the AppArmor security framework.
+
+As a workaround, run the following commands to disable access control for libvirt helper.
+
+```bash
+sudo apt-get install -y apparmor-profiles apparmor-utils
+sudo aa-complain /usr/lib/libvirt/virt-aa-helper
+```
