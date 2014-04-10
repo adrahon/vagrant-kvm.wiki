@@ -153,7 +153,7 @@ support as the default sharing protocol.
 
 There is a libvirt bug(not implemented yet) that is not allow file
 share with 9p by SELinux enforcement. To avoid it, you need to install
-policycoreutils-python package. Vagrant-kvm 0.1.7 or newer will fix it
+policycoreutils-python package. Vagrant-kvm 0.1.8 or newer will fix it
 for you automatically.
 
 
