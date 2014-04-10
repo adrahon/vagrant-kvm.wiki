@@ -12,8 +12,9 @@
 
 **NOTES**:
 
-- Because of the directory structure change in Vagrant 1.5, we do not
-  recommend to run vagrant-kvm with older versions of Vagrant.
+- Because Vagrant 1.5 changed the structure of the boxes directory,
+  we do not recommend to run vagrant-kvm with an older version of
+  Vagrant.
 
 - Some users have reported they are having problem running vagrant-kvm
   on Fedora. If you have such problem, please report it
@@ -103,9 +104,10 @@ Logout and login again so that PolicyKit will recognize your group.
 
 ### Configure NFS Server
 
-Up to vagrant-kvm 0.1.6, NFS is the only way to share folders between
-Vagrant host and a guest VM. (vagrant-kvm 0.1.7 or newer will be shipped
-with 9p share (virtfs) support as the default sharing protocol.)
+Up to vagrant-kvm 0.1.7, NFS is the only way to share folders between
+Vagrant host and a guest VM. (vagrant-kvm 0.1.8 or newer will be shipped
+with 9p share (virtfs) support as the default sharing protocol.) So
+you need to install NFS server on the host.
 
 
 #### Install and Start NFS Server
@@ -143,12 +145,17 @@ sudo firewall-cmd --permanent --zone public --add-service nfs
 sudo firewall-cmd --reload
 ```
 
+
 ### Prepare for 9p share
 
-Vagrant-kvm 0.1.7 or newer will be shipped with 9p share (virtfs) support as the default sharing protocol.
-There is a libvirt bug(not implemented yet) that is not allow file share with 9p by SELinux enforcement.
-To avoid it, you need to install policycoreutils-python package.
-Vagrant-kvm 0.1.7 or newer will fix it for you automatically.
+Vagrant-kvm 0.1.8 or newer will be shipped with 9p share (virtfs)
+support as the default sharing protocol.
+
+There is a libvirt bug(not implemented yet) that is not allow file
+share with 9p by SELinux enforcement. To avoid it, you need to install
+policycoreutils-python package. Vagrant-kvm 0.1.7 or newer will fix it
+for you automatically.
+
 
 ## Install Vagrant
 
@@ -178,8 +185,8 @@ Finally, install vagrant-kvm plugin.
 vagrant plugin install vagrant-kvm
 ```
 
-Verify that you have installed vagrant-kvm 0.1.6 or newer. The versions
-prior to 0.1.6 will not work with Vagrant 1.5 or newer.
+Verify that you have installed vagrant-kvm 0.1.7 or newer. The
+versions prior to 0.1.7 will not work with Vagrant 1.5 or newer.
 
 ```bash
 vagrant plugin list
