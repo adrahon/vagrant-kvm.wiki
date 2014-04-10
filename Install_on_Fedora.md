@@ -4,7 +4,7 @@
   * Fedora 20 is the version most recently tested for vagrant-kvm
   * 64-bit OS is recommended
 
-- **Vagrant 1.5.1, or newer**
+- **Vagrant 1.5.2, or newer**
 
 - **an processor that is capable to run KVM**
   * an Intel processor with the Intel VT and the Intel 64 extensions
@@ -14,12 +14,6 @@
 
 - Because of the directory structure change in Vagrant 1.5, we do not
   recommend to run vagrant-kvm with older versions of Vagrant.
-
-- The current release version **vagrant-kvm 0.1.5 will not work with
-  Vagrant 1.5 or newer**. To workaround, you will need to build a
-  develop version from the source code. This will require additional
-  packages to be installed (e.g. gcc, ruby-devel and git). If you do
-  not want it, please wait for a week or so for the 0.1.6 release.
 
 - Some users have reported they are having problem running vagrant-kvm
   on Fedora. If you have such problem, please report it
@@ -160,7 +154,7 @@ Vagrant-kvm 0.1.7 or newer will fix it for you automatically.
 
 Download the latest Fedora RPM package from the
 [Vagrant Download page](http://www.vagrantup.com/downloads.html).
-**We recommend Vagrant 1.5.1 or newer**.
+**We recommend Vagrant 1.5.2 or newer**.
 
 Install the package. (Replace `x.y.z` with the version you have.)
 
@@ -180,16 +174,16 @@ sudo rpm -ivh https://dl.bintray.com/mitchellh/vagrant/vagrant_x.y.z_x86_64.rpm
 
 Finally, install vagrant-kvm plugin.
 
-**IMPORTANT**: The current release version vagrant-kvm 0.1.5 will not
-work against Vagrant 1.5 or newer. Therefore you will need to build
-a develop version from the source code. This will require additional
-packages to be installed (e.g. gcc, ruby-devel and git). If you do not
-want it, please wait for a week or so for the 0.1.6 release.
-
 ```bash
 vagrant plugin install vagrant-kvm
 ```
 
+Verify that you have installed vagrant-kvm 0.1.6 or newer. The versions
+prior to 0.1.6 will not work with Vagrant 1.5 or newer.
+
+```bash
+vagrant plugin list
+```
 
 ### (Optional) Set vagrant-kvm as the Default Vagrant Provider
 
