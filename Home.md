@@ -22,6 +22,8 @@ There are several limitation for it.
 
 * How to [[Install_on_Fedora]]
 
+* How to [[Install_on_ArchLinux]]
+
 # Development
 
 [Development note](wiki/Development-note)
