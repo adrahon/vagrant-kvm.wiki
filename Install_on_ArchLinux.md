@@ -228,7 +228,7 @@ folders.
   * For more information, see
     [RSync - Synced Folders - Vagrant Documentation](http://docs.vagrantup.com/v2/synced-folders/rsync.html)
 
-A future version of vagrant-kvm will support another type
+Future versions of vagrant-kvm will support another type
 **9p** (virtfs) as the default synced folder type. 9p will have less
 performance overhead than NFS and also will not require root
 privilege.
@@ -243,7 +243,7 @@ sudo systemctl enable nfsd.service
 sudo systemctl start nfsd.service
 ```
 
-#### Enable NSFv3 Protocol
+#### Enable NFSv3 Protocol
 
 Vagrant will try to start NFS related services when necessary. However
 arch host plugin in Vagrant 1.5.2 only starts the services to enable
