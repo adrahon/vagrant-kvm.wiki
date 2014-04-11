@@ -29,6 +29,7 @@ Install the packages required to run vagrant-kvm.
 
 ```bash
 sudo yum -y install qemu-kvm libvirt libvirt-daemon-kvm libvirt-devel redir policycoreutils-python
+sudo yum -y install gcc-c++ make libtool
 ```
 
 Just for sure, reboot your system after installation.
