@@ -9,7 +9,7 @@
 | **Fedora 20** (plain) | (none) | 9p, nfs, rsync | [fedora20-amd64-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/fedora20-amd64-kvm.box) | 370MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm) |
 | **Fedora 19** | Ruby 2.0.0, gem, Puppet 3.2.3 | 9p, nfs (rsync will stall) | [fedora19-amd64-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/fedora19-amd64-kvm.box) | 478.1MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm) |
 | **Fedora 18** | Ruby 1.9.3, gem, Puppet 3.1.1, Chef 11.4.0 | 9p, nfs, rsync | [fedora18-amd64-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/fedora18-amd64-kvm.box) | 800MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm) |
-| **CoreOS 197.0.0** | docker 0.7.5 | (none) | [core-197.0.0-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/core-197.0.0-kvm.box) | 152MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm) |
+| **CoreOS 197.0.0** | Docker 0.7.5 | (none) | [core-197.0.0-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/core-197.0.0-kvm.box) | 152MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm) |
 | **Arch Linux 2014-04** | (none) | 9p, nfs, rsync | [arch-linux-amd64-kvm-20140412.box](https://vagrant-kvm-boxes-si.s3.amazonaws.com/arch-linux-amd64-kvm-20140412.box) | 590.4MB | [tatsuya6502](https://github.com/tatsuya6502/veewee-definitions) |
 
 **NOTE**: Synced folder type **9p** is only available in development version of vagrant-kvm.
