@@ -11,7 +11,7 @@
 | **Fedora 18** | Ruby 1.9.3, gem, Puppet 3.1.1, Chef 11.4.0 | 9p, nfs, rsync | [fedora18-amd64-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/fedora18-amd64-kvm.box) | 800MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm) |
 | **CoreOS 197.0.0** | Docker 0.7.5 | (none) | [core-197.0.0-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/core-197.0.0-kvm.box) | 152MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm) |
 | **Arch Linux 2014-04** | (none) | 9p, nfs, rsync | [arch-linux-amd64-kvm-20140412.box](https://vagrant-kvm-boxes-si.s3.amazonaws.com/arch-linux-amd64-kvm-20140412.box) | 590.4MB | [tatsuya6502](https://github.com/tatsuya6502/veewee-definitions) |
-
+| **CentOS 6.4** | (?) | nfs,rsync | [centos64-amd64-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/centos6.4-amd64-kvm.box)  | 461.4MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm)|
 **NOTE**: Synced folder type **9p** is only available in development version of vagrant-kvm.
 
 
@@ -20,5 +20,4 @@
 | Image Name   | Extras      | Synced Folders | URL (right-click and copy link address) | Size  | Maintainer |
 |:-------------|:------------|:--------------|:----------------------------------------|:------|:-----------|
 | **Ubuntu 14.04 "Trusty"** (Snapshot 2014.01.27) | Ruby 1.9.3, Python 2.7.6/3.3.3, gem, Puppet 3.4.2, Chef 11.8.2 | 9p, nfs, rsync | [trusty64_kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/trusty64_kvm.box) | 369MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm)
-| **CentOS 6.4** | (?) | (?) | [centos64-amd64-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/centos64-amd64-kvm.box) (403 Forbidden?) | 461.4MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm)
 | **Arch Linux 2013-08** | (none) | 9p, nfs, rsync | [archlinux-kvm.box](https://vagrant-kvm-boxes.s3.amazonaws.com/archlinux-kvm.box) | 657.6MB | [vagrant-kvm project](https://github.com/adrahon/vagrant-kvm)
