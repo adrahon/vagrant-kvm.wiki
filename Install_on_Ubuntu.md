@@ -3,23 +3,26 @@
 You need to install several packages before install vagrant-kvm.
 It is recommended to use 64bit OS for host.
 
-On precise, you need to install backported libvirt/qemu and most recent kernel.
+It is best for running vagrant-kvm on Ubuntu LTS Trusty(14.04) and later.
 
-You can use Personal Package Archive(PPA) with running following as root.
+If you are using Saucy(13.10) or Ubuntu LTS Precise(12.04),
+you need to install backported libvirt/qemu and most recent kernel.
+
+You can use Personal Package Archive(PPA) for Precise and Saucy with running following as root.
 ```bash
 sudo apt-add-repository ppa:miurahr/vagrant
 sudo apt-get update
 ```
 
-There is an issue which causes libvirt error with older kernel.
+There is an issue which causes libvirt error with some kernel versions.
 https://bugs.launchpad.net/apparmor/+bug/1236455
 https://github.com/adrahon/vagrant-kvm/issues/130#issuecomment-33306527
 
-For precise (12.04.02 LTS) and saucy, there is a tested kernel package `http://packages.ubuntu.com/precise/linux-image-3.11.0-15-generic`.
-
-```bash
-sudo apt-get install linux-image-3.11.0-15-generic
-```
+For precise (12.04.02 LTS): linux-image 3.2 series are official and no problem.
+If you use precise-backports, linux-image 3.5, 3.8 and 3.13 series are OK.
+For 3.11 series, you should use 3.11.0-15-generic and later.
+For Saucy(13.10): linux-image 3.11 series are offcial, and please check your kernel is
+linux-image-3.11.0-15 or later.
 
 Installation of dependency packages.
 
