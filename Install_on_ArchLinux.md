@@ -136,8 +136,7 @@ sudo mv /opt/vagrant/embedded/lib/pkgconfig/libcurl.pc{,.backup}
 
 ### Install vagrant-kvm Plugin
 
-Install vagrant-kvm plugin. You will need to specify libvirt path so
-that Vagrant can build ruby-libvirt gem.
+Install vagrant-kvm plugin:
 
 ```bash
 vagrant plugin install vagrant-kvm
