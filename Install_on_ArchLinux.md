@@ -35,7 +35,7 @@ Install the packages required to install and run vagrant-kvm.
 
 ```bash
 sudo pacman -Sy
-sudo pacman -S --noconfirm qemu libvirt bridge-utils dnsmasq
+sudo pacman -S --noconfirm qemu libvirt bridge-utils dnsmasq ebtables
 sudo pacman -S --noconfirm gcc make
 ```
 
@@ -140,7 +140,7 @@ Install vagrant-kvm plugin. You will need to specify libvirt path so
 that Vagrant can build ruby-libvirt gem.
 
 ```bash
-CONFIGURE_ARGS="with-libvirt-include=/usr/include/libvirt with-libvirt-lib=/usr/lib" vagrant plugin install vagrant-kvm
+vagrant plugin install vagrant-kvm
 ```
 
 Verify that you have installed vagrant-kvm 0.1.7 or newer. The
